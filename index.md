@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From Dynamic Mazes to Mountain Car: Reinforcement Learning from First Principles (English Version)](/technotesPdf/rl_maze_mountain_car_en.pdf)**
+* 🔴 **[从动态迷宫到 Mountain Car：从第一性原理理解强化学习（中文版）](/technotesPdf/rl_maze_mountain_car_zh.pdf)**
+
 * 🔵 **[From Joint GMMs to Mixture Density Networks: A Back-and-Forth Derivation (English Version)](/technotesPdf/gmr_mdn_dialogue_en.pdf)**
 * 🔴 **[从联合 GMM 到条件密度网络：GMR 与 MDN 的往返推导（中文版）](/technotesPdf/gmr_mdn_dialogue_zh.pdf)**
 
