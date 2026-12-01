@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From Environment Modeling to Bellman Iteration: A Complete Off-Policy Evaluation Experiment (English Version)](/technotesPdf/ope_blog_en.pdf)**
+* 🔴 **[从环境建模到 Bellman 迭代：离策略价值评估的完整实验复盘（中文版）](/technotesPdf/ope_blog_zh.pdf)**
+
 * 🔵 **[From Dynamic Mazes to Mountain Car: Reinforcement Learning from First Principles (English Version)](/technotesPdf/rl_maze_mountain_car_en.pdf)**
 * 🔴 **[从动态迷宫到 Mountain Car：从第一性原理理解强化学习（中文版）](/technotesPdf/rl_maze_mountain_car_zh.pdf)**
 
