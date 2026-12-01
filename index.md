@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From an Unknown Racetrack to 2.4269: A Reinforcement Learning Experiment from First Principles (English Version)](/technotesPdf/racetrack_blog_en.pdf)**
+* 🔴 **[从未知赛道到 2.4269：一次从第一性原理出发的强化学习实验（中文版）](/technotesPdf/racetrack_blog_zh.pdf)**
+
 * 🔵 **[From Environment Modeling to Bellman Iteration: A Complete Off-Policy Evaluation Experiment (English Version)](/technotesPdf/ope_blog_en.pdf)**
 * 🔴 **[从环境建模到 Bellman 迭代：离策略价值评估的完整实验复盘（中文版）](/technotesPdf/ope_blog_zh.pdf)**
 
