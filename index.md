@@ -8,6 +8,7 @@ title: Technical Notes
 
 * 🔵 **[From First Principles to Diagnosable PPO: CarRacing-v3 Derivation, Training Systems, and Controlled Experiments (English Version)](/technotesPdf/CarRacing_PPO_Research_en.pdf)**
 * 🔴 **[从第一性原理到可诊断的 PPO：CarRacing-v3 算法推导、训练系统与控制变量实验（中文版）](/technotesPdf/CarRacing_PPO_Research_zh.pdf)**
+  * 🎬 [Driving demonstration / 赛车驾驶演示（3 selected tracks）](/carracing-demo/) · [MP4](/technotesPdf/CarRacing_Run29_demo.mp4)
 
 * 🔵 **[From an Unknown Racetrack to 2.4269: A Reinforcement Learning Experiment from First Principles (English Version)](/technotesPdf/racetrack_blog_en.pdf)**
 * 🔴 **[从未知赛道到 2.4269：一次从第一性原理出发的强化学习实验（中文版）](/technotesPdf/racetrack_blog_zh.pdf)**
