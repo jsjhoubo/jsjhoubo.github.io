@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From Co-visit to Multi-Task Ranking: A Complete OTTO Recommender System Experiment (English Version)](/technotesPdf/OTTO_Recommender_System_en.pdf)**
+* 🔴 **[从 Co-visit 到多任务排序：OTTO 推荐系统完整实验复盘（中文版）](/technotesPdf/OTTO_Recommender_System_zh.pdf)**
+
 * 🔵 **[From First Principles to Diagnosable PPO: CarRacing-v3 Derivation, Training Systems, and Controlled Experiments (English Version)](/technotesPdf/CarRacing_PPO_Research_en.pdf)**
 * 🔴 **[从第一性原理到可诊断的 PPO：CarRacing-v3 算法推导、训练系统与控制变量实验（中文版）](/technotesPdf/CarRacing_PPO_Research_zh.pdf)**
   * 🎬 [Driving demonstration / 赛车驾驶演示（3 selected tracks）](/carracing-demo/) · [MP4](/technotesPdf/CarRacing_Run29_demo.mp4)
