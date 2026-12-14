@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From 11.19% to 85.80%: Landmark Recognition Across 81,313 Classes on a Single GPU (English Version)](/technotesPdf/GLDv2_training_blog_EN.pdf)**
+* 🔴 **[从11.19%到85.80%：单卡八万类地标识别完整实验复盘（中文版）](/technotesPdf/GLDv2_training_blog_CN_full_research.pdf)**
+
 * 🔵 **[From Co-visit to Multi-Task Ranking: A Complete OTTO Recommender System Experiment (English Version)](/technotesPdf/OTTO_Recommender_System_en.pdf)**
 * 🔴 **[从 Co-visit 到多任务排序：OTTO 推荐系统完整实验复盘（中文版）](/technotesPdf/OTTO_Recommender_System_zh.pdf)**
 
