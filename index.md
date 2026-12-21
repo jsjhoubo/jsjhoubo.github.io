@@ -4,6 +4,11 @@ title: Technical Notes
 ---
 欢迎来到我的技术博客！这里记录了我在数学物理计算机上的的学习和总结
 
+### 数学短文
+
+* **[流式加权方差：从平方和到稳定合并（中文）](/streaming-weighted-variance-zh/)**
+* **[Streaming Weighted Variance: From Raw Sums to a Stable Merge (English)](/streaming-weighted-variance-en/)**
+
 ### 📚 技术报告 (PDF 在线阅读)
 
 * 🔵 **[From 0.7432 to 0.8158: A News Recommendation Ranking Retrospective (English)](/technotesPdf/recommendation-ranking-retrospective-en.pdf)**
