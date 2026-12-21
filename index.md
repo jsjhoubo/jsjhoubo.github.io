@@ -6,6 +6,9 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[From 0.7432 to 0.8158: A News Recommendation Ranking Retrospective (English)](/technotesPdf/recommendation-ranking-retrospective-en.pdf)**
+* 🔴 **[从 0.7432 到 0.8158：一次新闻推荐排序的迭代（中文版）](/technotesPdf/recommendation-ranking-retrospective-zh.pdf)**
+
 * 🔵 **[From 11.19% to 85.80%: Landmark Recognition Across 81,313 Classes on a Single GPU (English Version)](/technotesPdf/GLDv2_training_blog_EN.pdf)**
 * 🔴 **[从11.19%到85.80%：单卡八万类地标识别完整实验复盘（中文版）](/technotesPdf/GLDv2_training_blog_CN_full_research.pdf)**
 
