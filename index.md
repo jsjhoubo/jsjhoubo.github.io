@@ -6,6 +6,8 @@ title: Technical Notes
 
 ### 📚 技术报告 (PDF 在线阅读)
 
+* 🔵 **[Making 1-bit HNSW Fast, Then Making It Accurate (English PDF)](/technotesPdf/wiki35m-1bit-hnsw-en.pdf)** · [Read online](/wiki35m-1bit-hnsw/)
+
 * 🔵 **[Streaming Weighted Variance: From Raw Sums to a Stable Merge (English)](/technotesPdf/streaming-weighted-variance-en.pdf)**
 * 🔴 **[流式加权方差：从平方和到稳定合并（中文版）](/technotesPdf/streaming-weighted-variance-zh.pdf)**
 
