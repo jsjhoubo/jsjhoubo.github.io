@@ -131,7 +131,20 @@ Before training a neural encoder, we tried 1-bit codes with per-dimension fitted
 
 Why could this happen? For any positive scalar, scaling a query multiplies every FP32 inner product by the same amount and preserves ordering in exact arithmetic. But a threshold bit such as `1[x_j >= t_j]` behaves differently when `t_j != 0`. A query value of 0.3 and a relevant document value of 5 are both positive; a threshold at 2 places them on opposite sides. Scaling the query can flip that bit without changing the FP32 ranking. Zero-threshold raw sign does not have that particular issue.
 
-We also tried per-vector max-absolute normalization before 1-, 2-, and 4-bit indexing. For a nonzero vector, dividing by its own max absolute value cannot change zero-threshold sign bits. The 32-shard numbers were accordingly close: **63.86% raw**, **63.90% max-abs 1-bit**, **63.73% max-abs 2-bit**; 4-bit did not finish the hybrid-memory run. This transform was not an orthogonal rotation, and more bits did not automatically produce better neighbors.
+### The indexes we built but did not take forward
+
+This was not a failed build. The early experiments used **32 physical shards of 1,093,750 vectors each**. We built raw B1, DP1, uniform U2/U4, and nonuniform DP4. A later set of indices, NB1/NU2/NU4, added per-vector max-absolute normalization. That is positive rescaling, not an orthogonal rotation; for nonzero inputs it does not change zero-threshold sign bits.
+
+| Build variant | Encoding and search distance | What actually failed or remained untested |
+|---|---|---|
+| DP1, 1-bit | Fit a minimum-squared-error split per dimension; Faiss Hamming over packed bits | Unscaled queries produced zero candidate coverage in the observed run. The multiplier diagnosed a scale mismatch; it was not a deployable fix. |
+| U2 / NU2, 2-bit | Four uniform buckets per dimension; packed bucket-ID L1. NU2 adds max-abs normalization. | NU2 reranked Recall@10 was **63.73%**, vs. **63.90%** for NB1 and **63.86%** for raw B1 under the 32-graph setup. There was no measured gain here. This was not DP2. |
+| U4 / NU4, 4-bit | Sixteen uniform buckets per dimension; NU4 adds max-abs normalization. | NU4 was stopped before the official full run completed. Hybrid FP32 retrieval showed roughly **4-second** warm/steady request latencies and around **1 QPS** in the later intervals. No final recall is reported. |
+| DP4, 4-bit | Fit up to 16 nonuniform buckets per dimension with dynamic programming; use packed bucket-ID L1. | Index artifacts were built and checked. We do not have a comparable official full-run recall result, so there is no supported claim that DP4 lost on quality. |
+
+**What the DP4 build proved:** the sampled per-shard fitting, batched packing, and AVX2 graph builder worked end to end. One shard's two-thread graph-construction log reported **322.99 seconds, 3,386 rows/s, and 16/16 self-hits**. A different shard reported around **38 seconds** for fitting and **32 seconds** for reading and packing. Do not add these into a single observed build time: they came from different shards. Self-hits confirm an index can find the sampled indexed vectors themselves; they do not establish retrieval quality against FP32 neighbors.
+
+**What it did not prove:** minimum reconstruction error does not imply the best inner-product ranking. For nonuniform bins, a one-step difference in bucket IDs does not represent a fixed distance in the source space. Meanwhile, the code payload rose from **96 bytes (1-bit)** to **192 (2-bit)** and **384 (4-bit)** per vector, before graph memory. The incomplete NU4 run exposed a memory and FP32-fetch problem, not a verdict on 4-bit recall. We kept the 1-bit payload and changed the learning objective instead.
 
 The useful takeaway was narrower than “scale the queries”: **we needed an input transform that uses only the current vector, applies consistently to both sides, and does not depend on a known answer**.
 
